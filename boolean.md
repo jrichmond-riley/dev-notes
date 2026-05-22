@@ -1,0 +1,1 @@
+A value that equates to True or False, 1 or 0, Yes or No, On or Off

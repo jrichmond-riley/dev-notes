@@ -1,0 +1,1 @@
+A sequence of steps to accomplish a task
